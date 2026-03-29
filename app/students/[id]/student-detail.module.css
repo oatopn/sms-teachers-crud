@@ -1,0 +1,14 @@
+.container { max-width: 600px; margin: 40px auto; padding: 20px; background: white; border-radius: 8px; box-shadow: 0 2px 4px rgba(0,0,0,0.1); }
+.header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px; border-bottom: 1px solid #eee; padding-bottom: 15px;}
+.title { font-size: 24px; font-weight: bold; }
+.actions { display: flex; gap: 10px; }
+.backBtn { color: #6c757d; text-decoration: none; font-size: 14px; padding: 8px 12px; border: 1px solid #ccc; border-radius: 4px;}
+.editBtn { background-color: #ffc107; color: #000; text-decoration: none; font-size: 14px; padding: 8px 12px; border-radius: 4px;}
+.detailRow { display: flex; margin-bottom: 15px; border-bottom: 1px solid #f9f9f9; padding-bottom: 10px; }
+.label { width: 150px; font-weight: bold; color: #555; }
+.value { flex: 1; color: #333;}
+.activeStatus { background-color: #d4edda; color: #155724; padding: 4px 8px; border-radius: 4px; font-size: 12px; }
+.inactiveStatus { background-color: #f8d7da; color: #721c24; padding: 4px 8px; border-radius: 4px; font-size: 12px; }
+.spinner { border: 4px solid #f3f3f3; border-top: 4px solid #28a745; border-radius: 50%; width: 40px; height: 40px; animation: spin 1s linear infinite; margin: 40px auto; }
+@keyframes spin { 0% { transform: rotate(0deg); } 100% { transform: rotate(360deg); } }
+.errorMsg { color: #dc3545; text-align: center; margin: 20px 0; }

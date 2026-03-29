@@ -1,0 +1,21 @@
+.container { padding: 20px; }
+.header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px; }
+.title { font-size: 24px; font-weight: bold; }
+.createBtn { background-color: #007bff; color: white; padding: 10px 15px; border-radius: 4px; text-decoration: none; font-size: 14px; }
+.filters { display: flex; gap: 10px; margin-bottom: 20px; }
+.searchInput, .statusSelect { padding: 8px; border: 1px solid #ccc; border-radius: 4px; font-size: 14px;}
+.searchInput { flex: 1; }
+.tableContainer { overflow-x: auto; background: white; border-radius: 4px; box-shadow: 0 1px 3px rgba(0,0,0,0.1); }
+.table { width: 100%; border-collapse: collapse; text-align: left; }
+.table th, .table td { padding: 12px 15px; border-bottom: 1px solid #ddd; font-size: 14px; }
+.table th { background-color: #f8f9fa; font-weight: 600;}
+.activeStatus { background-color: #d4edda; color: #155724; padding: 4px 8px; border-radius: 4px; font-size: 12px; }
+.inactiveStatus { background-color: #f8d7da; color: #721c24; padding: 4px 8px; border-radius: 4px; font-size: 12px; }
+.actions { display: flex; gap: 10px; }
+.viewBtn, .editBtn { color: #007bff; text-decoration: none; font-size: 14px; }
+.deleteBtn { color: #dc3545; background: none; border: none; cursor: pointer; font-size: 14px; }
+.pagination { display: flex; justify-content: space-between; align-items: center; margin-top: 20px; }
+.pageBtn { padding: 8px 12px; border: 1px solid #ccc; border-radius: 4px; cursor: pointer; background: white; font-size: 14px;}
+.pageBtn:disabled { opacity: 0.5; cursor: not-allowed; }
+.spinner { border: 4px solid #f3f3f3; border-top: 4px solid #3498db; border-radius: 50%; width: 40px; height: 40px; animation: spin 1s linear infinite; margin: 20px auto; }
+@keyframes spin { 0% { transform: rotate(0deg); } 100% { transform: rotate(360deg); } }
